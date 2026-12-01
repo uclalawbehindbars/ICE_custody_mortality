@@ -124,7 +124,6 @@ trimmed <- data_validated |>
     ice_death_report,
     latitude,
     longitude,
-    last_updated,
     additional_source
   )
 

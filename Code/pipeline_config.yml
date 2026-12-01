@@ -857,7 +857,6 @@ bbdp_ice_deaths:
     death_location: "str_split_i(place_of_death, '\n', 1)"
     death_city: "get_location_city(place_of_death)"
     death_state: "get_location_state(place_of_death)"
-    last_updated: "now()"
     ice_death_report: "str_replace(ice_death_report, '^[^h].*$', NA_character_)"
   renamings:
     state: state_territory
@@ -908,7 +907,6 @@ bbdp_ice_deaths:
     - death_location_validation
     - latitude
     - longitude
-    - last_updated
   qa:
     strict: false
     required_columns:  # These should never have NA values
